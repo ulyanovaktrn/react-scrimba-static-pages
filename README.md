@@ -1,2 +1,8 @@
-# react-scrimba-static-pages
-Projects completed as part of the first section of the Learn React course on Scrimba
+# React Static Pages
+
+## Preview
+
+### React Facts
+![React Facts Demo](./gifs/react-facts.gif "React Facts Demo")
+
+### Travel Journal
