@@ -1,0 +1,90 @@
+body {
+  font-family: Inter, sans-serif;
+  margin: 0;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #F55A5A;
+  height: 55px;
+  width: 100%;
+  color: white;
+}
+
+.title {
+  margin-left: 8px;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.place-card {
+  display: flex;
+  gap: 20px;
+  width: 80%;
+  max-width: 800px;
+  min-width: 300px;
+  margin: 20px auto;
+}
+
+.place-card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  justify-content: space-around;
+}
+
+.place-card-header .marker-ico {
+  height: 1rem;
+  margin-right: 0.5rem;
+}
+
+.place-card-header .country-name {
+  text-transform: uppercase;
+  font-size: 1rem;
+  margin-right: 12px;
+}
+
+.place-card-header .maps-link {
+  color: #2B283A;
+  font-size: 1rem;
+}
+
+.place-card-header .maps-link:visited {
+  color: #918E9B;
+}
+
+.place-img-container {
+  width: 210px;
+  height: 282px; 
+  overflow: hidden;
+  border-radius: 5px;
+  flex-shrink: 0;
+}
+
+.place-img {
+  width: 100%;
+  height: 100%; 
+  object-fit: cover;
+}
+
+.place-title {
+  margin: 0;
+}
+
+.date {
+  font-weight: bold;
+  margin-bottom: 0;
+}
+
+.place-description {
+  line-height: 1.5;
+  font-size: 0.8rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;  
+  overflow: hidden;
+  margin-top: 5px;
+}
